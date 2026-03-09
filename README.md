@@ -1,11 +1,10 @@
 # Fuel Cost Calculator
 
-A simple .NET MAUI app to compare fuel prices and determine the cheaper option.
+Simple .NET MAUI app that calculates which fuel is cheaper.
 
 ## Tech
 - C#
 - .NET MAUI
 
-## Features
-- Compare gasoline and natural gas prices
-- Simple mobile interface
+## Purpose
+This project was built to practice C# and programming logic.
